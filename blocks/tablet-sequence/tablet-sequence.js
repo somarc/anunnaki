@@ -5,11 +5,11 @@ export default function decorate(block) {
   sequenceCount += 1;
   const rows = [...block.children];
   block.id = block.id || `tablets-${sequenceCount}`;
-  block.setAttribute('aria-label', 'The eight tablet fragments');
+  block.setAttribute('aria-label', 'Eight chapters on the Anunnaki');
 
   const rail = document.createElement('nav');
   rail.className = 'tablet-sequence-rail';
-  rail.setAttribute('aria-label', 'Tablet fragments');
+  rail.setAttribute('aria-label', 'Book chapters');
   const railList = document.createElement('ol');
 
   rows.forEach((row, index) => {
@@ -46,7 +46,7 @@ export default function decorate(block) {
 
     const indexLabel = document.createElement('span');
     indexLabel.className = 'tablet-fragment-index';
-    indexLabel.textContent = `Fragment ${number}`;
+    indexLabel.textContent = `Chapter ${number}`;
     copy.prepend(indexLabel);
 
     const videoLinks = [...row.querySelectorAll('a')]
@@ -78,7 +78,7 @@ export default function decorate(block) {
     const item = document.createElement('li');
     const link = document.createElement('a');
     link.href = `#${row.id}`;
-    link.setAttribute('aria-label', `Go to fragment ${number}`);
+    link.setAttribute('aria-label', `Go to chapter ${number}`);
     link.innerHTML = `<span>${number}</span>`;
     item.append(link);
     railList.append(item);
