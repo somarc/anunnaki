@@ -1,5 +1,4 @@
 import {
-  loadHeader,
   loadFooter,
   decorateIcons,
   decorateSections,
@@ -184,7 +183,7 @@ async function loadEager(doc) {
  * @param {Element} doc The container element
  */
 async function loadLazy(doc) {
-  loadHeader(doc.querySelector('body > header'));
+  doc.querySelector('body > header')?.remove();
 
   const main = doc.querySelector('main');
   await loadSections(main);
@@ -204,6 +203,14 @@ async function loadLazy(doc) {
  * without impacting the user experience.
  */
 function loadDelayed() {
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = max > 0 ? `${Math.min(100, (window.scrollY / max) * 100)}%` : '0%';
+    document.body.style.setProperty('--archive-progress', progress);
+  };
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress, { passive: true });
   import('./consent-check.js');
   // load anything that can be postponed to the latest here
 }

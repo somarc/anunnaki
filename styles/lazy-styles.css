@@ -1,1 +1,18 @@
-/* add global styles that can be loaded post LCP here */
+/* Below-the-fold archive details */
+::selection {
+  background: var(--ochre);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ink);
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid var(--ink);
+  background: var(--copper);
+}

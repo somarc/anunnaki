@@ -1,34 +1,35 @@
-# Your Project's Title...
-Your project's description...
+# Anunnaki — The Clay Remembers
+
+A cinematic Adobe Edge Delivery Services experience built around an eight-part visual series exploring Anunnaki lore as myth, artifact, and cultural afterimage.
+
+## Experience
+
+- Full-bleed motion hero: **The Clay Remembers**
+- Eight scroll-driven `tablet-sequence` fragments
+- Interactive `omen-oracle` reading
+- Motion-aware and reduced-motion treatments
+- DA-authored content and media; the code repository contains no authored page fixtures
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
 
-## Documentation
+- Preview: <https://main--anunnaki--somarc.aem.page/>
+- Live: <https://main--anunnaki--somarc.aem.live/>
+- DA source: `somarc/anunnaki`
 
-Before using the aem-boilerplate, we recommand you to go through the documentation on https://www.aem.live/docs/ and more specifically:
-1. [Developer Tutorial](https://www.aem.live/developer/tutorial)
-2. [The Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project)
-3. [Web Performance](https://www.aem.live/developer/keeping-it-100)
-4. [Markup, Sections, Blocks, and Auto Blocking](https://www.aem.live/developer/markup-sections-blocks)
-
-## Installation
+## Local development
 
 ```sh
-npm i
+npm install
+node /Users/mhess/aem/aem-code/da/da-cli/bin/da.js up
 ```
 
-## Linting
+DA is the content source of truth. Use the local DA CLI for content, preview, and audit operations.
+
+## Quality
 
 ```sh
 npm run lint
 ```
 
-## Local development
-
-1. Create a new repository based on the `aem-boilerplate` template
-1. Add the [AEM Code Sync GitHub App](https://github.com/apps/aem-code-sync) to the repository
-1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
-1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
-1. Open the `{repo}` directory in your favorite IDE and start coding :)
+# Generated delivery derivatives
+media/videos/ contains browser-compatible H.264 and VP9 derivatives of the DA-managed visual series. DA remains the source of truth for authored content and source media.
