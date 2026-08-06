@@ -30,3 +30,6 @@ DA is the content source of truth. Use the local DA CLI for content, preview, an
 ```sh
 npm run lint
 ```
+
+# Generated delivery derivatives
+media/videos/ contains browser-compatible H.264 and VP9 derivatives of the DA-managed visual series. DA remains the source of truth for authored content and source media.
