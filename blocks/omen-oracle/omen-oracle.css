@@ -1,0 +1,130 @@
+/* stylelint-disable no-descending-specificity */
+.omen-oracle-container {
+  margin: 0 !important;
+  padding: clamp(90px, 13vw, 190px) 24px;
+  background:
+    radial-gradient(circle at 18% 22%, rgb(192 117 51 / 20%), transparent 28%),
+    #17100b;
+}
+
+.omen-oracle {
+  display: grid;
+  max-width: 1180px;
+  margin: auto;
+  border: 1px solid rgb(231 195 133 / 22%);
+  background: rgb(20 13 9 / 78%);
+  box-shadow: 0 40px 110px rgb(0 0 0 / 36%);
+}
+
+.omen-oracle-intro,
+.omen-oracle-console {
+  padding: clamp(34px, 6vw, 86px);
+}
+
+.omen-oracle-intro {
+  border-bottom: 1px solid rgb(231 195 133 / 16%);
+}
+
+.omen-oracle-intro > p:first-child {
+  color: var(--copper-light);
+  font-family: var(--label-font-family);
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.omen-oracle h2 {
+  margin: 24px 0 32px;
+  color: var(--bone);
+  font-family: var(--display-font-family);
+  font-size: clamp(58px, 8vw, 108px);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.82;
+}
+
+.omen-oracle h2 em {
+  color: var(--ochre);
+  font-weight: 400;
+}
+
+.omen-oracle-intro > p:last-child {
+  max-width: 36ch;
+  color: rgb(240 228 202 / 62%);
+}
+
+.omen-oracle-console {
+  display: grid;
+  min-height: 430px;
+  align-content: center;
+  justify-items: start;
+}
+
+.omen-oracle-glyph {
+  color: var(--ochre);
+  font-size: clamp(100px, 17vw, 220px);
+  line-height: 0.8;
+  text-shadow: 0 0 44px rgb(214 149 68 / 22%);
+  transform-origin: center;
+}
+
+.omen-oracle-glyph.is-struck {
+  animation: clay-strike 0.52s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.omen-oracle-result {
+  min-height: 130px;
+  margin: 36px 0;
+}
+
+.omen-oracle-result h3 {
+  margin: 0 0 12px;
+  color: var(--bone);
+  font-family: var(--display-font-family);
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.omen-oracle-result p {
+  max-width: 42ch;
+  color: rgb(240 228 202 / 65%);
+  font-size: 16px;
+}
+
+.omen-oracle-waiting {
+  font-family: var(--display-font-family);
+  font-style: italic;
+}
+
+@keyframes clay-strike {
+  0% {
+    opacity: 0;
+    filter: blur(8px);
+    transform: scale(1.7) rotate(8deg);
+  }
+
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1) rotate(0);
+  }
+}
+
+@media (width >= 800px) {
+  .omen-oracle {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .omen-oracle-intro {
+    border-right: 1px solid rgb(231 195 133 / 16%);
+    border-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omen-oracle-glyph.is-struck {
+    animation: none;
+  }
+}
+
+/* stylelint-enable no-descending-specificity */

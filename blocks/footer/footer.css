@@ -1,11 +1,14 @@
 footer {
-  background-color: var(--light-color);
+  background: var(--ink);
+  color: rgb(240 228 202 / 72%);
+  font-family: var(--label-font-family);
   font-size: var(--body-font-size-xs);
+  letter-spacing: 0.08em;
 }
 
 footer .footer > div {
-  margin: auto;
   max-width: 1200px;
+  margin: auto;
   padding: 40px 24px 24px;
 }
 
