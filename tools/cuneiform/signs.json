@@ -1,0 +1,2255 @@
+{
+ "cats": {
+  "cosmos": "Gods & cosmos",
+  "society": "Kingship & kin",
+  "body": "Body & act",
+  "land": "Field, flock & vessel",
+  "scribe": "Tablet & number",
+  "syllabary": "Syllabary staples"
+ },
+ "signs": [
+  {
+   "name": "AN",
+   "glyph": "𒀭",
+   "cp": "U+1202D",
+   "uname": "AN",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "an",
+     "sky, heaven; the god An"
+    ],
+    [
+     "diĝir",
+     "god, goddess"
+    ]
+   ],
+   "syll": [
+    "an"
+   ],
+   "logo": [
+    [
+     "Anu(m)",
+     "the sky god"
+    ],
+    [
+     "šamû",
+     "heaven"
+    ],
+    [
+     "ilu(m)",
+     "god (as DINGIR)"
+    ]
+   ],
+   "det": "Preposed before divine names; transliterated as superscript d (ᵈEN.LÍL = Enlil).",
+   "note": "The most consequential sign in the corpus: one wedge-cluster serves as the god An, the noun for god, the word for heaven, and the silent classifier that marks any name as divine. Polyvalence in miniature."
+  },
+  {
+   "name": "KI",
+   "glyph": "𒆠",
+   "cp": "U+121A0",
+   "uname": "KI",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "ki",
+     "earth, ground, place"
+    ]
+   ],
+   "syll": [
+    "ki",
+    "qí"
+   ],
+   "logo": [
+    [
+     "erṣetu(m)",
+     "earth, land; underworld"
+    ],
+    [
+     "ašru(m)",
+     "place"
+    ]
+   ],
+   "det": "Postposed after place names; transliterated as superscript ki (nibruᵏⁱ = Nippur).",
+   "note": "Pairs with AN in the merism an-ki, “heaven and earth” — the Sumerian name for the totality of the cosmos."
+  },
+  {
+   "name": "UD",
+   "glyph": "𒌓",
+   "cp": "U+12313",
+   "uname": "UD",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "ud / u₄",
+     "day, daylight, storm"
+    ],
+    [
+     "utu",
+     "the sun god Utu"
+    ],
+    [
+     "babbar",
+     "white, shining"
+    ]
+   ],
+   "syll": [
+    "ud",
+    "ut",
+    "uṭ",
+    "tam"
+   ],
+   "logo": [
+    [
+     "ūmu(m)",
+     "day"
+    ],
+    [
+     "šamšu(m)",
+     "sun; the god Šamaš (ᵈUTU)"
+    ],
+    [
+     "peṣû(m)",
+     "white (as BABBAR)"
+    ]
+   ],
+   "det": null,
+   "note": "A textbook polyvalent sign: sun, day, whiteness, the sun god, and a stack of syllabic values. Context and phonetic complements tell the reader which is meant."
+  },
+  {
+   "name": "IM",
+   "glyph": "𒅎",
+   "cp": "U+1214E",
+   "uname": "IM",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "im",
+     "clay; wind, storm"
+    ]
+   ],
+   "syll": [
+    "im"
+   ],
+   "logo": [
+    [
+     "ṭīdu(m)",
+     "clay"
+    ],
+    [
+     "šāru(m)",
+     "wind"
+    ],
+    [
+     "Adad",
+     "the storm god (as ᵈIM)"
+    ]
+   ],
+   "det": null,
+   "note": "Clay and storm share one sign, and the storm god rides it as ᵈIM. Every tablet in this archive is, materially, im."
+  },
+  {
+   "name": "MUŠ₃",
+   "glyph": "𒈹",
+   "cp": "U+12239",
+   "uname": "MUSH3",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "mùš",
+     "face, appearance; cultic standard"
+    ],
+    [
+     "inanna",
+     "the goddess Inanna (ᵈINANNA)"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "Ištar",
+     "the goddess Ištar (ᵈINANNA)"
+    ]
+   ],
+   "det": null,
+   "note": "The sign that writes Inanna’s name; its archaic ancestor is generally identified with the looped reed-post standard that marks the goddess in Uruk-period art."
+  },
+  {
+   "name": "ME",
+   "glyph": "𒈨",
+   "cp": "U+12228",
+   "uname": "ME",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "me",
+     "divine ordinance, office, cultic power"
+    ]
+   ],
+   "syll": [
+    "me",
+    "mì"
+   ],
+   "logo": [
+    [
+     "parṣu(m)",
+     "divine ordinance, rite"
+    ]
+   ],
+   "det": null,
+   "note": "The me are the institutional powers of civilization that Enki distributes in Enki and the World Order (Chapter V). Doubled as MEŠ, the sign also marks plurality on logograms in Akkadian text."
+  },
+  {
+   "name": "NAM",
+   "glyph": "𒉆",
+   "cp": "U+12246",
+   "uname": "NAM",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "nam",
+     "fate, destiny; abstract prefix (nam-lugal, “kingship”)"
+    ]
+   ],
+   "syll": [
+    "nam"
+   ],
+   "logo": [
+    [
+     "šīmtu(m)",
+     "fate, destiny"
+    ]
+   ],
+   "det": null,
+   "note": "With TAR it forms nam–tar, “to decree destiny” — the assembly’s defining act in Chapter III. Prefixed to a noun it abstracts it, the way English uses “-ship” or “-hood.”"
+  },
+  {
+   "name": "TAR",
+   "glyph": "𒋻",
+   "cp": "U+122FB",
+   "uname": "TAR",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "tar / kud",
+     "to cut; to decide, decree"
+    ]
+   ],
+   "syll": [
+    "tar"
+   ],
+   "logo": [
+    [
+     "parāsu(m)",
+     "to cut off; to decide"
+    ]
+   ],
+   "det": null,
+   "note": "Destiny in Mesopotamia is not foretold but cut — the idiom nam–tar treats a decree like a physical act of severance."
+  },
+  {
+   "name": "ZI",
+   "glyph": "𒍣",
+   "cp": "U+12363",
+   "uname": "ZI",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "zi",
+     "breath, life; throat"
+    ],
+    [
+     "zid",
+     "right, true, loyal"
+    ]
+   ],
+   "syll": [
+    "zi"
+   ],
+   "logo": [
+    [
+     "napištu(m)",
+     "life, breath, person"
+    ]
+   ],
+   "det": null,
+   "note": "Oaths are sworn zi–DN, “by the life of the god.” The same sign carries “true” — breath and truth were not far apart."
+  },
+  {
+   "name": "KUR",
+   "glyph": "𒆳",
+   "cp": "U+121B3",
+   "uname": "KUR",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "kur",
+     "mountain; foreign land; the netherworld"
+    ]
+   ],
+   "syll": [
+    "kur"
+   ],
+   "logo": [
+    [
+     "šadû(m)",
+     "mountain"
+    ],
+    [
+     "mātu(m)",
+     "land, country"
+    ]
+   ],
+   "det": null,
+   "note": "Three stacked hills. From the alluvium every horizon was mountain, so kur came to mean elsewhere — including the land below, the kur of Inana’s Descent (Chapter VI)."
+  },
+  {
+   "name": "ENGUR",
+   "glyph": "𒇉",
+   "cp": "U+121C9",
+   "uname": "LAGAB TIMES HAL",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "engur",
+     "the subterranean fresh waters; the goddess Nammu"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "apsû(m)",
+     "the deep (as a cosmic region)"
+    ]
+   ],
+   "det": null,
+   "note": "The cosmic fresh-water deep beneath the earth, Enki’s realm; with A it writes íd, “river.” Compare the compound ZU.AB (abzu) in the compounds list."
+  },
+  {
+   "name": "ŠÁR",
+   "glyph": "𒊹",
+   "cp": "U+122B9",
+   "uname": "SHAR2",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "šár",
+     "totality, all; the number 3,600"
+    ]
+   ],
+   "syll": [
+    "šár"
+   ],
+   "logo": [
+    [
+     "kiššatu(m)",
+     "totality, world"
+    ]
+   ],
+   "det": null,
+   "note": "The round number of totality. Literary counts like “three hundred above, three hundred below” (Chapter VIII) work in the same register: numbers as gestures, not censuses."
+  },
+  {
+   "name": "EZEN",
+   "glyph": "𒂡",
+   "cp": "U+120A1",
+   "uname": "EZEN",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "ezen",
+     "festival"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "isinnu(m)",
+     "festival"
+    ]
+   ],
+   "det": null,
+   "note": "The cultic calendar in one sign. Temple life ran festival to festival, and offering lists are dated by them."
+  },
+  {
+   "name": "NUN",
+   "glyph": "𒉣",
+   "cp": "U+12263",
+   "uname": "NUN",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "nun",
+     "prince, noble; deep"
+    ]
+   ],
+   "syll": [
+    "nun"
+   ],
+   "logo": [
+    [
+     "rubû(m)",
+     "prince"
+    ]
+   ],
+   "det": null,
+   "note": "NUN.KI writes Eridu, Enki’s city — literally the “princely place.” See the compounds list."
+  },
+  {
+   "name": "AB",
+   "glyph": "𒀊",
+   "cp": "U+1200A",
+   "uname": "AB",
+   "cat": "cosmos",
+   "sum": [
+    [
+     "ab",
+     "sea (in a-ab-ba)"
+    ],
+    [
+     "èš",
+     "shrine, sanctuary"
+    ]
+   ],
+   "syll": [
+    "ab",
+    "ap"
+   ],
+   "logo": [
+    [
+     "bītu(m)",
+     "shrine (as ÈŠ)"
+    ]
+   ],
+   "det": null,
+   "note": "With ZU it spells abzu (written ZU.AB), the fresh-water deep under the earth."
+  },
+  {
+   "name": "LUGAL",
+   "glyph": "𒈗",
+   "cp": "U+12217",
+   "uname": "LUGAL",
+   "cat": "society",
+   "sum": [
+    [
+     "lugal",
+     "king; owner, master"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "šarru(m)",
+     "king"
+    ]
+   ],
+   "det": null,
+   "note": "The word is transparently lú + gal, “great man,” but the sign is written and treated as a single unit. Compare the two-sign spelling in the compounds list."
+  },
+  {
+   "name": "EN",
+   "glyph": "𒂗",
+   "cp": "U+12097",
+   "uname": "EN",
+   "cat": "society",
+   "sum": [
+    [
+     "en",
+     "lord, lady; the en (high cultic office)"
+    ]
+   ],
+   "syll": [
+    "en"
+   ],
+   "logo": [
+    [
+     "bēlu(m)",
+     "lord"
+    ]
+   ],
+   "det": null,
+   "note": "Enlil and Enki carry it as a title. At Uruk the en was the city’s highest cultic office — political and sacral authority in one word."
+  },
+  {
+   "name": "NIN",
+   "glyph": "𒎏",
+   "cp": "U+1238F",
+   "uname": "NIN",
+   "cat": "society",
+   "sum": [
+    [
+     "nin",
+     "lady, mistress, queen"
+    ],
+    [
+     "ereš",
+     "queen"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "bēltu(m)",
+     "lady, mistress"
+    ]
+   ],
+   "det": null,
+   "note": "Opens the names Ninlil, Ninḫursaĝa, Ereškigal (“queen of the great earth”) — and, disconcertingly for translators, the male Ninurta’s as well: divine name elements keep their own history."
+  },
+  {
+   "name": "LÚ",
+   "glyph": "𒇽",
+   "cp": "U+121FD",
+   "uname": "LU2",
+   "cat": "society",
+   "sum": [
+    [
+     "lú",
+     "man, person; the one of…"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "amēlu(m)",
+     "man, human being"
+    ]
+   ],
+   "det": "Preposed before professions and classes of persons (ᵈᵘᵇ… — see LÚ.DUB.SAR type writings).",
+   "note": "The generic human. Lexical lists organize whole professions under it — the scribal view of society as a list of kinds of lú."
+  },
+  {
+   "name": "MUNUS",
+   "glyph": "𒊩",
+   "cp": "U+122A9",
+   "uname": "SAL",
+   "cat": "society",
+   "sum": [
+    [
+     "munus",
+     "woman, female"
+    ],
+    [
+     "sal",
+     "thin, fine"
+    ]
+   ],
+   "syll": [
+    "sal",
+    "šal"
+   ],
+   "logo": [
+    [
+     "sinništu(m)",
+     "woman"
+    ]
+   ],
+   "det": "Preposed before women’s names; transliterated as superscript f or munus.",
+   "note": "Sign-list name SAL. The female determinative of personal names throughout Akkadian text."
+  },
+  {
+   "name": "TUR",
+   "glyph": "𒌉",
+   "cp": "U+12309",
+   "uname": "TUR",
+   "cat": "society",
+   "sum": [
+    [
+     "tur",
+     "small, young"
+    ],
+    [
+     "dumu",
+     "child, son"
+    ]
+   ],
+   "syll": [
+    "tur"
+   ],
+   "logo": [
+    [
+     "māru(m)",
+     "son (as DUMU)"
+    ],
+    [
+     "ṣeḫru(m)",
+     "small, young"
+    ]
+   ],
+   "det": null,
+   "note": "dumu-munus, “female child,” is the standard writing for daughter. Citizens of a city are its dumu — “sons of Nippur” means Nippurites."
+  },
+  {
+   "name": "AD",
+   "glyph": "𒀜",
+   "cp": "U+1201C",
+   "uname": "AD",
+   "cat": "society",
+   "sum": [
+    [
+     "ad",
+     "father (ad-da)"
+    ]
+   ],
+   "syll": [
+    "ad",
+    "at",
+    "aṭ"
+   ],
+   "logo": [
+    [
+     "abu(m)",
+     "father"
+    ]
+   ],
+   "det": null,
+   "note": "Also the “voice” in ad–gi₄, “to advise, deliberate” — counsel as answering voice, an assembly word."
+  },
+  {
+   "name": "AMA",
+   "glyph": "𒂼",
+   "cp": "U+120BC",
+   "uname": "GA2 TIMES AN",
+   "cat": "society",
+   "sum": [
+    [
+     "ama",
+     "mother"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "ummu(m)",
+     "mother"
+    ]
+   ],
+   "det": null,
+   "note": "Graphically a compound: the sign AN nested inside the container-sign GÁ. Scribes built new signs by placing one inside another — the sign list records the recipe as GÁ×AN."
+  },
+  {
+   "name": "DAM",
+   "glyph": "𒁮",
+   "cp": "U+1206E",
+   "uname": "DAM",
+   "cat": "society",
+   "sum": [
+    [
+     "dam",
+     "spouse"
+    ]
+   ],
+   "syll": [
+    "dam"
+   ],
+   "logo": [
+    [
+     "aššatu(m)",
+     "wife"
+    ],
+    [
+     "mutu(m)",
+     "husband"
+    ]
+   ],
+   "det": null,
+   "note": "Gender-neutral in Sumerian: one word for either partner. Akkadian splits it into wife and husband — languages carve kinship differently even inside one script."
+  },
+  {
+   "name": "ŠEŠ",
+   "glyph": "𒋀",
+   "cp": "U+122C0",
+   "uname": "SHESH",
+   "cat": "society",
+   "sum": [
+    [
+     "šeš",
+     "brother"
+    ]
+   ],
+   "syll": [
+    "šeš"
+   ],
+   "logo": [
+    [
+     "aḫu(m)",
+     "brother"
+    ]
+   ],
+   "det": null,
+   "note": "Also the first element in the conventional writing of the city Ur (ŠEŠ.UNUG / ŠEŠ.AB) — see the compounds list."
+  },
+  {
+   "name": "ARAD",
+   "glyph": "𒀴",
+   "cp": "U+12034",
+   "uname": "ARAD",
+   "cat": "society",
+   "sum": [
+    [
+     "arad / ìr",
+     "servant, slave"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "(w)ardu(m)",
+     "servant, slave"
+    ]
+   ],
+   "det": null,
+   "note": "The seal formula of Mesopotamian officialdom: PN, arad of the king (or of a god). Loyalty was written as service."
+  },
+  {
+   "name": "UN",
+   "glyph": "𒌦",
+   "cp": "U+12326",
+   "uname": "UN",
+   "cat": "society",
+   "sum": [
+    [
+     "ùĝ / un",
+     "people, population"
+    ]
+   ],
+   "syll": [
+    "un"
+   ],
+   "logo": [
+    [
+     "nišū",
+     "people"
+    ]
+   ],
+   "det": null,
+   "note": "The governed mass — the ones on whom the assembly’s decrees land."
+  },
+  {
+   "name": "KALAM",
+   "glyph": "𒌧",
+   "cp": "U+12327",
+   "uname": "KALAM",
+   "cat": "society",
+   "sum": [
+    [
+     "kalam",
+     "the Land (Sumer itself)"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "mātu(m)",
+     "the land"
+    ]
+   ],
+   "det": null,
+   "note": "Sumer’s own word for its own country. Everything else is kur, foreign; kalam is home. The pair is a complete political geography."
+  },
+  {
+   "name": "ÉRIN",
+   "glyph": "𒂟",
+   "cp": "U+1209F",
+   "uname": "ERIN2",
+   "cat": "society",
+   "sum": [
+    [
+     "érin",
+     "troops; work-gang, labor levy"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "ṣābu(m)",
+     "troops, workers"
+    ]
+   ],
+   "det": null,
+   "note": "Army and workforce are one word — the same gangs dug canals and marched. Atra-ḫasīs’ striking gods (Chapter VII) are divine érin."
+  },
+  {
+   "name": "GAL",
+   "glyph": "𒃲",
+   "cp": "U+120F2",
+   "uname": "GAL",
+   "cat": "society",
+   "sum": [
+    [
+     "gal",
+     "great, big"
+    ]
+   ],
+   "syll": [
+    "gal"
+   ],
+   "logo": [
+    [
+     "rabû(m)",
+     "great"
+    ]
+   ],
+   "det": null,
+   "note": "The magnifier: é-gal “great house” (palace), lú-gal “great man” (king), diĝir gal-gal “the great gods” — the phrase the tablets use for the assembled Anunna."
+  },
+  {
+   "name": "URU",
+   "glyph": "𒌷",
+   "cp": "U+12337",
+   "uname": "URU",
+   "cat": "society",
+   "sum": [
+    [
+     "uru / iri",
+     "city"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "ālu(m)",
+     "city"
+    ]
+   ],
+   "det": "Preposed before city names in Akkadian (ᵘʳᵘBabili = Babylon).",
+   "note": "Mesopotamian religion happened in cities (Chapter IV). This sign is the stage on which the whole tradition stands."
+  },
+  {
+   "name": "UNUG",
+   "glyph": "𒀕",
+   "cp": "U+12015",
+   "uname": "AB GUNU",
+   "cat": "society",
+   "sum": [
+    [
+     "unug",
+     "Uruk"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "Uruk",
+     "the city of Uruk"
+    ]
+   ],
+   "det": null,
+   "note": "Sign-list name AB gunû — the sign AB with added hatching (gunû). Inanna’s city, home of the Eanna; by convention written UNUG.KI."
+  },
+  {
+   "name": "KIŠ",
+   "glyph": "𒆧",
+   "cp": "U+121A7",
+   "uname": "KISH",
+   "cat": "society",
+   "sum": [
+    [
+     "kiš",
+     "Kiš"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "Kiš",
+     "the city of Kiš"
+    ]
+   ],
+   "det": null,
+   "note": "“King of Kiš” became the title of overlordship over the whole land — the model for Akkadian šar kiššati, “king of the world,” by learned pun on kiššatu, totality."
+  },
+  {
+   "name": "É",
+   "glyph": "𒂍",
+   "cp": "U+1208D",
+   "uname": "E2",
+   "cat": "society",
+   "sum": [
+    [
+     "é",
+     "house, household; temple"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "bītu(m)",
+     "house"
+    ]
+   ],
+   "det": null,
+   "note": "The temple household of Chapter IV. é-gal, “great house,” became Akkadian ēkallu, “palace,” and traveled on into Hebrew hêḵāl, “temple” — one sign’s afterlife across three languages."
+  },
+  {
+   "name": "KA",
+   "glyph": "𒅗",
+   "cp": "U+12157",
+   "uname": "KA",
+   "cat": "body",
+   "sum": [
+    [
+     "ka",
+     "mouth"
+    ],
+    [
+     "inim",
+     "word, matter"
+    ],
+    [
+     "gù",
+     "voice, cry"
+    ],
+    [
+     "zú",
+     "tooth"
+    ],
+    [
+     "dug₄",
+     "to speak"
+    ]
+   ],
+   "syll": [
+    "ka"
+   ],
+   "logo": [
+    [
+     "pû(m)",
+     "mouth"
+    ],
+    [
+     "amatu(m)",
+     "word (as INIM)"
+    ],
+    [
+     "rigmu(m)",
+     "voice (as GÙ)"
+    ]
+   ],
+   "det": null,
+   "note": "The showcase of polyvalence: one sign for mouth, word, voice, tooth, and the verb of speaking. Five readings, one picture of a head with the mouth area marked."
+  },
+  {
+   "name": "SAG",
+   "glyph": "𒊕",
+   "cp": "U+12295",
+   "uname": "SAG",
+   "cat": "body",
+   "sum": [
+    [
+     "saĝ",
+     "head; first, foremost"
+    ]
+   ],
+   "syll": [
+    "sag",
+    "sak",
+    "šak"
+   ],
+   "logo": [
+    [
+     "rēšu(m)",
+     "head; beginning"
+    ]
+   ],
+   "det": null,
+   "note": "Head, top, and beginning — of a person, a field, an account, a year."
+  },
+  {
+   "name": "IGI",
+   "glyph": "𒅆",
+   "cp": "U+12146",
+   "uname": "IGI",
+   "cat": "body",
+   "sum": [
+    [
+     "igi",
+     "eye; face; before, in front of"
+    ]
+   ],
+   "syll": [
+    "ši",
+    "lim"
+   ],
+   "logo": [
+    [
+     "īnu(m)",
+     "eye"
+    ],
+    [
+     "pānū",
+     "face; before"
+    ]
+   ],
+   "det": null,
+   "note": "Witnesses in contracts appear igi PN-šè, “before so-and-so.” Seeing and witnessing were the same act of the eye."
+  },
+  {
+   "name": "ŠU",
+   "glyph": "𒋗",
+   "cp": "U+122D7",
+   "uname": "SHU",
+   "cat": "body",
+   "sum": [
+    [
+     "šu",
+     "hand"
+    ]
+   ],
+   "syll": [
+    "šu"
+   ],
+   "logo": [
+    [
+     "qātu(m)",
+     "hand"
+    ]
+   ],
+   "det": null,
+   "note": "The hand receives, seizes, and returns: šu–ti “to receive,” šu–gi₄ “to repay.” Legal and economic life is conjugated through this sign."
+  },
+  {
+   "name": "ŠÀ",
+   "glyph": "𒊮",
+   "cp": "U+122AE",
+   "uname": "SHA3",
+   "cat": "body",
+   "sum": [
+    [
+     "šà",
+     "heart, interior, womb; middle of"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "libbu(m)",
+     "heart, interior; mind, will"
+    ]
+   ],
+   "det": null,
+   "note": "Thought and will live in the šà; “in the midst of the city” is written through the same interior. Anatomy doubles as preposition."
+  },
+  {
+   "name": "ZU",
+   "glyph": "𒍪",
+   "cp": "U+1236A",
+   "uname": "ZU",
+   "cat": "body",
+   "sum": [
+    [
+     "zu",
+     "to know"
+    ]
+   ],
+   "syll": [
+    "zu",
+    "sú"
+   ],
+   "logo": [
+    [
+     "idû(m)",
+     "to know"
+    ]
+   ],
+   "det": null,
+   "note": "Knowledge, and — inverted into ZU.AB — the watery deep where Enki keeps it. The compounds list has the full writing of abzu."
+  },
+  {
+   "name": "SU",
+   "glyph": "𒋢",
+   "cp": "U+122E2",
+   "uname": "SU",
+   "cat": "body",
+   "sum": [
+    [
+     "su",
+     "flesh, body, skin"
+    ]
+   ],
+   "syll": [
+    "su"
+   ],
+   "logo": [
+    [
+     "zumru(m)",
+     "body"
+    ]
+   ],
+   "det": null,
+   "note": "A workhorse syllable in Akkadian; in Sumerian, the body that omens read and demons afflict."
+  },
+  {
+   "name": "TI",
+   "glyph": "𒋾",
+   "cp": "U+122FE",
+   "uname": "TI",
+   "cat": "body",
+   "sum": [
+    [
+     "ti",
+     "rib; arrow"
+    ],
+    [
+     "ti(l)",
+     "to live, to keep alive"
+    ]
+   ],
+   "syll": [
+    "ti"
+   ],
+   "logo": [
+    [
+     "balāṭu(m)",
+     "to live; life"
+    ]
+   ],
+   "det": null,
+   "note": "Rib and life share the sign — the pun behind Ninti, “lady of the rib / lady who makes live,” born to heal Enki’s rib in Enki and Ninḫursaĝa. A wordplay old enough to predate its most famous echo."
+  },
+  {
+   "name": "DU",
+   "glyph": "𒁺",
+   "cp": "U+1207A",
+   "uname": "DU",
+   "cat": "body",
+   "sum": [
+    [
+     "du / ĝen",
+     "to go"
+    ],
+    [
+     "gub",
+     "to stand"
+    ],
+    [
+     "túm",
+     "to bring"
+    ]
+   ],
+   "syll": [
+    "du"
+   ],
+   "logo": [
+    [
+     "alāku(m)",
+     "to go"
+    ]
+   ],
+   "det": null,
+   "note": "One sign, three verbs of the legs. Grammar decides: the reader supplies the reading the sentence requires — cuneiform trusts its readers."
+  },
+  {
+   "name": "KAK",
+   "glyph": "𒆕",
+   "cp": "U+12195",
+   "uname": "KAK",
+   "cat": "body",
+   "sum": [
+    [
+     "gag",
+     "peg, nail"
+    ],
+    [
+     "dù",
+     "to build, erect"
+    ]
+   ],
+   "syll": [
+    "kak"
+   ],
+   "logo": [
+    [
+     "sikkatu(m)",
+     "peg"
+    ],
+    [
+     "epēšu(m)",
+     "to build, to do"
+    ]
+   ],
+   "det": null,
+   "note": "The verb of royal legitimacy: kings prove themselves by what they dù. See the parsed sentence below the sign list."
+  },
+  {
+   "name": "GAR",
+   "glyph": "𒃻",
+   "cp": "U+120FB",
+   "uname": "GAR",
+   "cat": "body",
+   "sum": [
+    [
+     "ĝar",
+     "to place, set, establish"
+    ],
+    [
+     "ninda",
+     "bread"
+    ]
+   ],
+   "syll": [
+    "gar"
+   ],
+   "logo": [
+    [
+     "šakānu(m)",
+     "to place"
+    ],
+    [
+     "akalu(m)",
+     "bread (as NINDA)"
+    ]
+   ],
+   "det": null,
+   "note": "Placing and bread in one sign — the archaic form is a ration bowl. Offerings set before the god, rations set before the worker: the economy of Chapter VII in a wedge-cluster."
+  },
+  {
+   "name": "A",
+   "glyph": "𒀀",
+   "cp": "U+12000",
+   "uname": "A",
+   "cat": "land",
+   "sum": [
+    [
+     "a",
+     "water; seed, offspring"
+    ]
+   ],
+   "syll": [
+    "a"
+   ],
+   "logo": [
+    [
+     "mû",
+     "water"
+    ]
+   ],
+   "det": null,
+   "note": "The commonest sign in the syllabary, and the first thing irrigation civilization needed a word for. Water and progeny share it — both are what flows onward."
+  },
+  {
+   "name": "ŠE",
+   "glyph": "𒊺",
+   "cp": "U+122BA",
+   "uname": "SHE",
+   "cat": "land",
+   "sum": [
+    [
+     "še",
+     "barley, grain"
+    ]
+   ],
+   "syll": [
+    "še"
+   ],
+   "logo": [
+    [
+     "uṭṭetu(m)",
+     "barley; grain (also a weight unit)"
+    ]
+   ],
+   "det": null,
+   "note": "Barley was salary, loan, and standard of value; the smallest weight unit is one “grain.” Most of the corpus is not myth but receipts counted in še."
+  },
+  {
+   "name": "GI",
+   "glyph": "𒄀",
+   "cp": "U+12100",
+   "uname": "GI",
+   "cat": "land",
+   "sum": [
+    [
+     "gi",
+     "reed"
+    ]
+   ],
+   "syll": [
+    "gi",
+    "ge"
+   ],
+   "logo": [
+    [
+     "qanû(m)",
+     "reed"
+    ]
+   ],
+   "det": null,
+   "note": "The stylus itself, gi-dub-ba, “tablet reed.” Enki warns Atra-ḫasīs through a reed wall (Chapter VII); the whole script is reed pressed into clay."
+  },
+  {
+   "name": "GI₄",
+   "glyph": "𒄄",
+   "cp": "U+12104",
+   "uname": "GI4",
+   "cat": "land",
+   "sum": [
+    [
+     "gi₄",
+     "to return, come back; to answer"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "târu(m)",
+     "to return"
+    ]
+   ],
+   "det": null,
+   "note": "Homophone of gi, distinguished on paper by the subscript — see the conventions note above. Kur-nu-gi₄-a, “the land of no return,” hangs its entire theology on this verb."
+  },
+  {
+   "name": "GIŠ",
+   "glyph": "𒄑",
+   "cp": "U+12111",
+   "uname": "GISH",
+   "cat": "land",
+   "sum": [
+    [
+     "ĝiš",
+     "tree, wood"
+    ]
+   ],
+   "syll": [
+    "is",
+    "iṣ",
+    "iz"
+   ],
+   "logo": [
+    [
+     "iṣu(m)",
+     "tree, wood"
+    ]
+   ],
+   "det": "Preposed before trees and wooden objects (ᵍⁱˢᵎ…).",
+   "note": "The determinative of the carpenter’s world: plows, boats, thrones, and the tools that dug the canals all march under ĜIŠ in the lists."
+  },
+  {
+   "name": "GÁN",
+   "glyph": "𒃷",
+   "cp": "U+120F7",
+   "uname": "GAN2",
+   "cat": "land",
+   "sum": [
+    [
+     "gán / gána",
+     "field, arable plot"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "eqlu(m)",
+     "field"
+    ]
+   ],
+   "det": null,
+   "note": "The surveyed field — cuneiform mathematics grew out of measuring exactly this sign: area problems, canal spoil, seed rates."
+  },
+  {
+   "name": "APIN",
+   "glyph": "𒀳",
+   "cp": "U+12033",
+   "uname": "APIN",
+   "cat": "land",
+   "sum": [
+    [
+     "apin",
+     "plow"
+    ],
+    [
+     "engar",
+     "farmer, cultivator"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "epinnu(m)",
+     "(seeder) plow"
+    ],
+    [
+     "ikkaru(m)",
+     "farmer (as ENGAR)"
+    ]
+   ],
+   "det": null,
+   "note": "Tool and profession in one sign. The Farmer’s Instructions — a Sumerian almanac — is organized around its year."
+  },
+  {
+   "name": "GUD",
+   "glyph": "𒄞",
+   "cp": "U+1211E",
+   "uname": "GUD",
+   "cat": "land",
+   "sum": [
+    [
+     "gud / gu₄",
+     "ox, bull"
+    ]
+   ],
+   "syll": [
+    "gud"
+   ],
+   "logo": [
+    [
+     "alpu(m)",
+     "ox"
+    ]
+   ],
+   "det": null,
+   "note": "Plow engine and prestige animal. gu₄-an-na, the Bull of Heaven that Inanna unleashes in Gilgameš, is in the compounds list."
+  },
+  {
+   "name": "ÁB",
+   "glyph": "𒀖",
+   "cp": "U+12016",
+   "uname": "AB2",
+   "cat": "land",
+   "sum": [
+    [
+     "áb",
+     "cow"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "littu(m)",
+     "cow"
+    ]
+   ],
+   "det": null,
+   "note": "Temple herds were audited animal by animal; dairy scenes line the friezes of archaic temples."
+  },
+  {
+   "name": "UDU",
+   "glyph": "𒇻",
+   "cp": "U+121FB",
+   "uname": "LU",
+   "cat": "land",
+   "sum": [
+    [
+     "udu",
+     "sheep"
+    ],
+    [
+     "lu",
+     "to be abundant; to graze"
+    ]
+   ],
+   "syll": [
+    "lu"
+   ],
+   "logo": [
+    [
+     "immeru(m)",
+     "sheep"
+    ]
+   ],
+   "det": null,
+   "note": "Sign-list name LU. The sheep fed the temples and — through the inspected liver of extispicy — answered questions the assembly of the gods was thought to have already decided."
+  },
+  {
+   "name": "ANŠE",
+   "glyph": "𒀲",
+   "cp": "U+12032",
+   "uname": "ANSHE",
+   "cat": "land",
+   "sum": [
+    [
+     "anše",
+     "donkey, equid"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "imēru(m)",
+     "donkey"
+    ]
+   ],
+   "det": null,
+   "note": "The freight and caravan animal of the third millennium; horses arrive late and are written, tellingly, anše-kur-ra — “donkey of the mountains.”"
+  },
+  {
+   "name": "UR",
+   "glyph": "𒌨",
+   "cp": "U+12328",
+   "uname": "UR",
+   "cat": "land",
+   "sum": [
+    [
+     "ur",
+     "dog; he of… (in personal names)"
+    ]
+   ],
+   "syll": [
+    "ur"
+   ],
+   "logo": [
+    [
+     "kalbu(m)",
+     "dog"
+    ]
+   ],
+   "det": null,
+   "note": "ur-maḫ, “great ur,” is the lion. In names like Ur-Nammu the element is conventionally rendered “he of (the goddess) Nammu.” The city Ur is a different writing entirely — see the compounds list."
+  },
+  {
+   "name": "MUŠ",
+   "glyph": "𒈲",
+   "cp": "U+12232",
+   "uname": "MUSH",
+   "cat": "land",
+   "sum": [
+    [
+     "muš",
+     "snake, serpent"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "ṣēru(m)",
+     "snake"
+    ]
+   ],
+   "det": null,
+   "note": "Entwined serpents wind up the libation vase of Gudea for Ninĝišzida — an image with a very long afterlife in other people’s symbols."
+  },
+  {
+   "name": "ḪA",
+   "glyph": "𒄩",
+   "cp": "U+12129",
+   "uname": "HA",
+   "cat": "land",
+   "sum": [
+    [
+     "ku₆",
+     "fish"
+    ],
+    [
+     "ḫa",
+     "(syllable; also “may” in wishes)"
+    ]
+   ],
+   "syll": [
+    "ḫa"
+   ],
+   "logo": [
+    [
+     "nūnu(m)",
+     "fish"
+    ]
+   ],
+   "det": "Postposed after fish names (…ᵏᵘ⁶).",
+   "note": "The marshes fed Sumer; lexical lists catalogue dozens of fish under this classifier."
+  },
+  {
+   "name": "ḪU",
+   "glyph": "𒄷",
+   "cp": "U+12137",
+   "uname": "HU",
+   "cat": "land",
+   "sum": [
+    [
+     "mušen",
+     "bird"
+    ],
+    [
+     "ḫu",
+     "(syllable)"
+    ]
+   ],
+   "syll": [
+    "ḫu"
+   ],
+   "logo": [
+    [
+     "iṣṣūru(m)",
+     "bird"
+    ]
+   ],
+   "det": "Postposed after bird names (…ᵐᵘˢᵉⁿ).",
+   "note": "Anzû, the storm-bird who steals the tablet of destinies, carries this classifier — even cosmic thieves are filed correctly."
+  },
+  {
+   "name": "ĜEŠTIN",
+   "glyph": "𒃾",
+   "cp": "U+120FE",
+   "uname": "GESHTIN",
+   "cat": "land",
+   "sum": [
+    [
+     "ĝeštin",
+     "vine, grape, wine"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "karānu(m)",
+     "wine, vine"
+    ]
+   ],
+   "det": null,
+   "note": "Wine was the northern, imported luxury; the southern drink of gods and workers alike is under BI."
+  },
+  {
+   "name": "BI",
+   "glyph": "𒁉",
+   "cp": "U+12049",
+   "uname": "BI",
+   "cat": "land",
+   "sum": [
+    [
+     "kaš",
+     "beer"
+    ],
+    [
+     "bi",
+     "(the possessive/demonstrative enclitic -bi)"
+    ]
+   ],
+   "syll": [
+    "bi",
+    "bé",
+    "pí"
+   ],
+   "logo": [
+    [
+     "šikaru(m)",
+     "beer"
+    ]
+   ],
+   "det": null,
+   "note": "Beer is the daily ration, the wage, and the offering — brewed in temple breweries under the goddess Ninkasi, to whom a hymn doubles as a recipe."
+  },
+  {
+   "name": "DUG",
+   "glyph": "𒂁",
+   "cp": "U+12081",
+   "uname": "DUG",
+   "cat": "land",
+   "sum": [
+    [
+     "dug",
+     "pot, vessel"
+    ]
+   ],
+   "syll": [
+    "dug"
+   ],
+   "logo": [
+    [
+     "karpatu(m)",
+     "pot"
+    ]
+   ],
+   "det": "Preposed before vessel names (ᵈᵘᵍ…).",
+   "note": "The classifier of the potter’s inventory; ration texts measure beer and oil jar by jar."
+  },
+  {
+   "name": "GA",
+   "glyph": "𒂵",
+   "cp": "U+120B5",
+   "uname": "GA",
+   "cat": "land",
+   "sum": [
+    [
+     "ga",
+     "milk"
+    ]
+   ],
+   "syll": [
+    "ga"
+   ],
+   "logo": [
+    [
+     "šizbu(m)",
+     "milk"
+    ]
+   ],
+   "det": null,
+   "note": "A staple syllable in Akkadian spelling, and the dairy of the temple herds in Sumerian."
+  },
+  {
+   "name": "DUB",
+   "glyph": "𒁾",
+   "cp": "U+1207E",
+   "uname": "DUB",
+   "cat": "scribe",
+   "sum": [
+    [
+     "dub",
+     "(clay) tablet"
+    ]
+   ],
+   "syll": [
+    "dub",
+    "ṭup"
+   ],
+   "logo": [
+    [
+     "ṭuppu(m)",
+     "tablet"
+    ]
+   ],
+   "det": null,
+   "note": "dub-sar, “tablet-writer,” is the scribe; é-dub-ba-a, “tablet house,” the school. The profession that made every other entry on this page knowable."
+  },
+  {
+   "name": "SAR",
+   "glyph": "𒊬",
+   "cp": "U+122AC",
+   "uname": "SAR",
+   "cat": "scribe",
+   "sum": [
+    [
+     "sar",
+     "to write; garden plot (also an area unit)"
+    ]
+   ],
+   "syll": [
+    "sar"
+   ],
+   "logo": [
+    [
+     "šaṭāru(m)",
+     "to write"
+    ]
+   ],
+   "det": "Postposed after vegetables and garden plants (…ˢᵃʳ).",
+   "note": "Writing, the garden bed, and the unit that measures it share a sign — scribal culture keeping its accounts even inside the sign list."
+  },
+  {
+   "name": "MU",
+   "glyph": "𒈬",
+   "cp": "U+1222C",
+   "uname": "MU",
+   "cat": "scribe",
+   "sum": [
+    [
+     "mu",
+     "name; year; line of text"
+    ]
+   ],
+   "syll": [
+    "mu"
+   ],
+   "logo": [
+    [
+     "šumu(m)",
+     "name"
+    ],
+    [
+     "šattu(m)",
+     "year"
+    ]
+   ],
+   "det": null,
+   "note": "Years were named, not numbered — “year: Ur-Nammu became king” — so name and year genuinely are one idea. Date lists of year-names are a backbone of chronology."
+  },
+  {
+   "name": "KÙ",
+   "glyph": "𒆬",
+   "cp": "U+121AC",
+   "uname": "KU3",
+   "cat": "scribe",
+   "sum": [
+    [
+     "kù",
+     "pure, sacred; precious metal"
+    ]
+   ],
+   "syll": [],
+   "logo": [
+    [
+     "ellu(m)",
+     "pure, holy"
+    ]
+   ],
+   "det": null,
+   "note": "kù-babbar, “white precious,” is silver — the money of the ancient world (see compounds); kù-sig₁₇ is gold. Purity and bullion share a root idea: the refined."
+  },
+  {
+   "name": "DIŠ",
+   "glyph": "𒁹",
+   "cp": "U+12079",
+   "uname": "DISH",
+   "cat": "scribe",
+   "sum": [
+    [
+     "diš",
+     "one (the vertical wedge)"
+    ]
+   ],
+   "syll": [],
+   "logo": [],
+   "det": "Preposed before male personal names (the Personenkeil, transliterated ᵐ or ᴵ).",
+   "note": "The simplest possible sign: one vertical wedge. It counts “one,” and silently flags that a man’s name follows — reading cuneiform means noticing which wedges are words and which are furniture."
+  },
+  {
+   "name": "U",
+   "glyph": "𒌋",
+   "cp": "U+1230B",
+   "uname": "U",
+   "cat": "scribe",
+   "sum": [
+    [
+     "u",
+     "ten"
+    ]
+   ],
+   "syll": [
+    "u"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "The corner-wedge for ten. With DIŠ it builds every number to fifty-nine — see the number line below."
+  },
+  {
+   "name": "MIN",
+   "glyph": "𒈫",
+   "cp": "U+1222B",
+   "uname": "MIN",
+   "cat": "scribe",
+   "sum": [
+    [
+     "min",
+     "two"
+    ]
+   ],
+   "syll": [
+    "min"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Two — and in lexical lists, the “ditto” mark repeating the entry above. Scribes invented the abbreviation along with the list."
+  },
+  {
+   "name": "NU",
+   "glyph": "𒉡",
+   "cp": "U+12261",
+   "uname": "NU",
+   "cat": "scribe",
+   "sum": [
+    [
+     "nu",
+     "not; negation"
+    ]
+   ],
+   "syll": [
+    "nu"
+   ],
+   "logo": [
+    [
+     "lā / ul",
+     "not"
+    ]
+   ],
+   "det": null,
+   "note": "The negation that makes kur-nu-gi₄-a — “the land of no return” — the underworld’s formal name (Chapter VI)."
+  },
+  {
+   "name": "E",
+   "glyph": "𒂊",
+   "cp": "U+1208A",
+   "uname": "E",
+   "cat": "scribe",
+   "sum": [
+    [
+     "e",
+     "(the ergative and locative-terminative case vowel; levee, ditch)"
+    ]
+   ],
+   "syll": [
+    "e"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Grammar made visible: in lugal-e, this sign is the case marker telling you the king is the one doing the deed. See the parsed sentence."
+  },
+  {
+   "name": "BA",
+   "glyph": "𒁀",
+   "cp": "U+12040",
+   "uname": "BA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "ba",
+     "to allot, distribute, share out"
+    ]
+   ],
+   "syll": [
+    "ba"
+   ],
+   "logo": [
+    [
+     "zâzu(m)",
+     "to divide"
+    ]
+   ],
+   "det": null,
+   "note": "Also a verbal prefix in Sumerian. As a word: the act of allotment — rations, offices, destinies. The Anunnaki economy runs on ba."
+  },
+  {
+   "name": "MA",
+   "glyph": "𒈠",
+   "cp": "U+12220",
+   "uname": "MA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "ma",
+     "(syllable)"
+    ]
+   ],
+   "syll": [
+    "ma"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Pure syllabic workhorse. Its homophone má, “boat,” is a different sign (MA₂) — the subscript system keeping sound-alikes apart on paper."
+  },
+  {
+   "name": "NA",
+   "glyph": "𒈾",
+   "cp": "U+1223E",
+   "uname": "NA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "na",
+     "(syllable; incense, stele in some compounds)"
+    ]
+   ],
+   "syll": [
+    "na"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Among the most frequent signs in Akkadian spelling; closes the writing of é-an-na and gu₄-an-na in the compounds list."
+  },
+  {
+   "name": "TA",
+   "glyph": "𒋫",
+   "cp": "U+122EB",
+   "uname": "TA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "ta",
+     "(the ablative case: from, out of)"
+    ]
+   ],
+   "syll": [
+    "ta"
+   ],
+   "logo": [
+    [
+     "ištu / ultu",
+     "from"
+    ]
+   ],
+   "det": null,
+   "note": "A case ending you can point at: -ta marks motion away, in myth as in accounting."
+  },
+  {
+   "name": "DA",
+   "glyph": "𒁕",
+   "cp": "U+12055",
+   "uname": "DA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "da",
+     "arm, side; (the comitative case: together with)"
+    ]
+   ],
+   "syll": [
+    "da"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "The “with” of Sumerian grammar — gods act diĝir-da, with a god — and the arm at your side that the case grew from."
+  },
+  {
+   "name": "LA",
+   "glyph": "𒆷",
+   "cp": "U+121B7",
+   "uname": "LA",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "la",
+     "(syllable)"
+    ]
+   ],
+   "syll": [
+    "la"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Frequent in Akkadian spelling — the negation lā rides on it — and in the middle of den-líl-lá, “of Enlil.”"
+  },
+  {
+   "name": "LI",
+   "glyph": "𒇷",
+   "cp": "U+121F7",
+   "uname": "LI",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "li",
+     "(syllable; juniper in ĝišli)"
+    ]
+   ],
+   "syll": [
+    "li",
+    "le"
+   ],
+   "logo": [],
+   "det": null,
+   "note": "Syllabic staple; as a plant word, the aromatic juniper burned in ritual fumigation."
+  },
+  {
+   "name": "NI",
+   "glyph": "𒉌",
+   "cp": "U+1224C",
+   "uname": "NI",
+   "cat": "syllabary",
+   "sum": [
+    [
+     "ì",
+     "oil, fat"
+    ],
+    [
+     "ni",
+     "(syllable)"
+    ]
+   ],
+   "syll": [
+    "ni",
+    "né",
+    "ì",
+    "lí"
+   ],
+   "logo": [
+    [
+     "šamnu(m)",
+     "oil (as Ì / Ì.ĜIŠ)"
+    ]
+   ],
+   "det": null,
+   "note": "Oil for rations, for anointing, for lamps, for divination poured on water. One of the eight signs on the oracle block of this book — the archive answers in staples."
+  }
+ ],
+ "compounds": [
+  {
+   "glyphs": "𒀭𒆠",
+   "tr": "an-ki",
+   "norm": "“heaven and earth”",
+   "d": "The Sumerian merism for the whole cosmos: name the two edges and you have named everything between them. The prologue’s subject in two signs."
+  },
+  {
+   "glyphs": "𒀭𒂗𒆤",
+   "tr": "ᵈen-líl",
+   "norm": "Enlil",
+   "d": "The divine determinative AN (silent, superscript d), then EN + LÍL (the sign KID): “Lord Wind” by the traditional rendering, chief executive of the divine assembly. The determinative tells the reader a god is coming before the name begins."
+  },
+  {
+   "glyphs": "𒀭𒈹",
+   "tr": "ᵈinanna",
+   "norm": "Inanna / Ištar",
+   "d": "Determinative plus the MÙŠ sign: the goddess of Uruk, who walks into the underworld in Chapter VI carrying exactly this writing in the incipit."
+  },
+  {
+   "glyphs": "𒂍𒃲",
+   "tr": "é-gal",
+   "norm": "“great house” → ēkallu, palace",
+   "d": "Sumerian compound, loaned into Akkadian ēkallu, traveling on into Hebrew hêḵāl “temple, palace.” A three-thousand-year word history in two signs."
+  },
+  {
+   "glyphs": "𒂍𒆳",
+   "tr": "é-kur",
+   "norm": "Ekur, “Mountain House”",
+   "d": "Enlil’s temple at Nippur, the religious center of the land for centuries (Chapter IV). Temple names are theological statements: the mountain brought into the city."
+  },
+  {
+   "glyphs": "𒂍𒀭𒈾",
+   "tr": "é-an-na",
+   "norm": "Eanna, “House of Heaven”",
+   "d": "Inanna’s precinct at Uruk — among the oldest monumental complexes on earth, and the find-spot of the earliest written tablets."
+  },
+  {
+   "glyphs": "𒂍𒁾𒁀𒀀",
+   "tr": "é-dub-ba-a",
+   "norm": "“tablet house” — the scribal school",
+   "d": "Where every sign on this page was drilled, copied, and memorized. Sumerian school texts joke about tuition, canings, and homework: the humanities have not changed."
+  },
+  {
+   "glyphs": "𒉣𒆠",
+   "tr": "nun-ki (eridu)",
+   "norm": "Eridu",
+   "d": "“The princely place”: Enki’s city, whose shrine opened toward the fresh waters under the earth. By tradition the first city, where kingship first descended."
+  },
+  {
+   "glyphs": "𒀕𒆠",
+   "tr": "unug-ki",
+   "norm": "Uruk",
+   "d": "City of Inanna and Gilgameš. The postposed KI quietly classifies the name as a place — the mirror image of the divine determinative."
+  },
+  {
+   "glyphs": "𒋀𒀕",
+   "tr": "šeš-unug (urim₂)",
+   "norm": "Ur",
+   "d": "The conventional writing of the city Ur (also ŠEŠ.AB, urim₅) — home of the great ziggurat and of Enheduana, the first author whose name we know."
+  },
+  {
+   "glyphs": "𒆧𒆠",
+   "tr": "kiš-ki",
+   "norm": "Kiš",
+   "d": "The northern city whose kingship meant hegemony. “King of Kiš” outlived the city’s power as a title of empire."
+  },
+  {
+   "glyphs": "𒍪𒀊",
+   "tr": "zu-ab (abzu)",
+   "norm": "the Abzu → Akkadian apsû",
+   "d": "The subterranean fresh-water deep, Enki’s domain, written by convention with the signs in this inverted order. The word survives, by a long and disputed road, in English “abyss.”"
+  },
+  {
+   "glyphs": "𒉆𒋻",
+   "tr": "nam-tar",
+   "norm": "“to decree destiny”; the god Namtar",
+   "d": "The assembly’s defining verb (Chapter III) — and, personified, Namtar, minister of the underworld who comes to collect what was decreed (Chapter VI)."
+  },
+  {
+   "glyphs": "𒆳𒉡𒄄𒀀",
+   "tr": "kur-nu-gi₄-a",
+   "norm": "“the land of no return”",
+   "d": "The underworld’s formal name in the Descent of Inana: mountain-land + not + return. The theology is entirely inside the grammar."
+  },
+  {
+   "glyphs": "𒄞𒀭𒈾",
+   "tr": "gu₄-an-na",
+   "norm": "the Bull of Heaven",
+   "d": "The weapon Inanna demands from An in Gilgameš — drought embodied. Its slaughter costs Enkidu his life."
+  },
+  {
+   "glyphs": "𒆬𒌓",
+   "tr": "kù-babbar",
+   "norm": "silver",
+   "d": "“White precious.” UD here is read babbar — the same sign that is sun, day, and white elsewhere on this page. Silver by weight was money for two millennia before coinage."
+  },
+  {
+   "glyphs": "𒀭𒊹",
+   "tr": "an-šár",
+   "norm": "Anšar, “whole heaven”",
+   "d": "With Kišar, “whole earth,” a primordial generation in Enūma eliš (Chapter VIII). Assyrian theology heard its own god Aššur in the name — politics by etymology."
+  },
+  {
+   "glyphs": "𒇽𒃲",
+   "tr": "lú-gal",
+   "norm": "“great man” — the etymology of lugal",
+   "d": "The word for king spelled out in its parts. Written as the fused single sign LUGAL in actual use — shown here unpacked, the way a lexical list would teach it."
+  },
+  {
+   "glyphs": "𒁾𒊬",
+   "tr": "dub-sar",
+   "norm": "scribe → ṭupšarru",
+   "d": "“Tablet-writer.” The signature line of thousands of tablets, and the profession that closes this book’s first chapter: some scribes signed with a curse on whoever might steal their work."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "1",
+   "glyphs": "𒁹",
+   "tr": "diš"
+  },
+  {
+   "v": "2",
+   "glyphs": "𒈫",
+   "tr": "min"
+  },
+  {
+   "v": "3",
+   "glyphs": "𒐈",
+   "tr": "eš₅"
+  },
+  {
+   "v": "9",
+   "glyphs": "𒐎",
+   "tr": "ilimmu"
+  },
+  {
+   "v": "10",
+   "glyphs": "𒌋",
+   "tr": "u"
+  },
+  {
+   "v": "23",
+   "glyphs": "𒌋𒌋𒐈",
+   "tr": "20 + 3"
+  },
+  {
+   "v": "59",
+   "glyphs": "𒐐𒐎",
+   "tr": "50 + 9"
+  },
+  {
+   "v": "60",
+   "glyphs": "𒁹",
+   "tr": "ĝeš — same wedge as 1, next place"
+  },
+  {
+   "v": "70",
+   "glyphs": "𒁹𒌋",
+   "tr": "60 + 10"
+  },
+  {
+   "v": "3600",
+   "glyphs": "𒊹",
+   "tr": "šár — “totality”"
+  }
+ ],
+ "sentence": {
+  "parts": [
+   {
+    "glyph": "𒈗",
+    "tr": "lugal",
+    "gloss": "king"
+   },
+   {
+    "glyph": "𒂊",
+    "tr": "-e",
+    "gloss": "ergative case: marks the actor"
+   },
+   {
+    "glyph": "𒂍",
+    "tr": "é",
+    "gloss": "house, temple"
+   },
+   {
+    "glyph": "𒈬",
+    "tr": "mu-",
+    "gloss": "verbal prefix chain:"
+   },
+   {
+    "glyph": "𒌦",
+    "tr": "-un-",
+    "gloss": "…he/she…"
+   },
+   {
+    "glyph": "𒆕",
+    "tr": "dù",
+    "gloss": "built"
+   }
+  ],
+  "tr": "lugal-e é mu-un-dù",
+  "norm": "“The king built the temple.”",
+  "d": "The classic first sentence of Sumerian grammar. The ergative -e marks the king as agent; the chain mu-un- carries person and direction into the verb; dù lands the deed. Royal inscriptions repeat this skeleton ten thousand times."
+ }
+}
